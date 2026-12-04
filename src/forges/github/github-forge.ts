@@ -2199,7 +2199,7 @@ export class GithubForge extends RestGitForge {
     /**
      * Re-runs one job from a finished workflow run, and the jobs it depends on. Never retried.
      *
-     * @param jobId A {@link CiJob.id}.
+     * @param jobId A {@link CiJob} id.
      */
     public async rerunWorkflowJob({jobId}: Readonly<{jobId: CiJob['id']}>) {
         await this.rest({

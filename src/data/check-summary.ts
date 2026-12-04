@@ -46,8 +46,8 @@ export const checkShape = defineShape({
         alsoUndefined: true,
     }),
     /**
-     * The {@link CiRun.id} of the CI run that ran this check. `undefined` for commit statuses and
-     * external checks.
+     * The id of the {@link CiRun} that ran this check. `undefined` for commit statuses and external
+     * checks.
      */
     ciRunId: optionalShape('', {
         alsoUndefined: true,

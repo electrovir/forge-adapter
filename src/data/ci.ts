@@ -86,7 +86,7 @@ export type CiRun = typeof ciRunShape.runtimeType;
 export const ciJobShape = defineShape({
     /** Opaque. Only pass it back to the same forge. */
     id: '',
-    /** The {@link CiRun.id} of the run this job belongs to. */
+    /** The id of the {@link CiRun} this job belongs to. */
     ciRunId: '',
     name: '',
     status: enumShape(CiStatus),

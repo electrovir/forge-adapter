@@ -1330,7 +1330,7 @@ export type ListCiRunsParams = ReadonlyDeep<typeof listCiRunsParamsShape.runtime
  * @category Internal
  */
 export const ciRunIdParamsShape = defineShape({
-    /** A {@link CiRun.id}. */
+    /** A {@link CiRun} id. */
     ciRunId: '',
 });
 
@@ -1347,7 +1347,7 @@ export type CiRunIdParams = ReadonlyDeep<typeof ciRunIdParamsShape.runtimeType>;
  * @category Internal
  */
 export const getJobLogParamsShape = defineShape({
-    /** A {@link CiJob.id}. */
+    /** A {@link CiJob} id. */
     jobId: '',
 });
 
